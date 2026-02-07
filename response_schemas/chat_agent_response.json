@@ -1,0 +1,46 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "69870dcf379b04a07f49ee71",
+  "agent_purpose": "conversational_assistant",
+  "description": "Conversational AI assistant that engages in natural dialogue, answers questions, provides information, and maintains context across the conversation session using memory",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "message": "string",
+      "context_used": "string",
+      "conversation_id": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "message": "Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think and learn like humans. These systems can perform tasks that typically require human intelligence, such as understanding language, recognizing patterns, solving problems, and making decisions. AI powers a wide range of technologies, from voice assistants and recommendation engines to self-driving cars and advanced robotics.",
+      "context_used": "none",
+      "conversation_id": "mem_cm4h4g7a90ree0srac5swg6sx_1"
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-12T17:42:20Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:03:38.615165",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "message": "Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think and learn like humans. These systems can perform tasks that typically require human intelligence, such as understanding language, recognizing patterns, solving problems, and making decisions. AI powers a wide range of technologies, from voice assistants and recommendation engines to self-driving cars and advanced robotics.",
+      "context_used": "none",
+      "conversation_id": "mem_cm4h4g7a90ree0srac5swg6sx_1"
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-12T17:42:20Z"
+    }
+  },
+  "test_passed": true
+}

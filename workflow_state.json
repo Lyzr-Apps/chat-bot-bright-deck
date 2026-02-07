@@ -1,0 +1,53 @@
+{
+  "workflow_name": "Chat Agent Workflow",
+  "created_at": "2026-02-07",
+  "agents": {
+    "chat_agent": {
+      "agent_id": "69870dcf379b04a07f49ee71",
+      "name": "Chat Agent",
+      "type": "Single",
+      "status": "active",
+      "features": [
+        {
+          "type": "MEMORY",
+          "config": {
+            "max_messages_context_count": 10
+          }
+        }
+      ]
+    }
+  },
+  "workflow_structure": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "chat_agent",
+        "type": "Agent",
+        "label": "Chat Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69870dcf379b04a07f49ee71"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Response Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "chat_agent"
+      },
+      {
+        "source": "chat_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

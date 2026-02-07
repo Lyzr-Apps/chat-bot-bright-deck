@@ -1,0 +1,22 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "69870dcf379b04a07f49ee71",
+  "test_message": "What is artificial intelligence?",
+  "expected_purpose": "Conversational AI assistant that engages in natural dialogue",
+  "timestamp": "2026-02-07T10:03:38.614630",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "message": "Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think and learn like humans. These systems can perform tasks that typically require human intelligence, such as understanding language, recognizing patterns, solving problems, and making decisions. AI powers a wide range of technologies, from voice assistants and recommendation engines to self-driving cars and advanced robotics.",
+      "context_used": "none",
+      "conversation_id": "mem_cm4h4g7a90ree0srac5swg6sx_1"
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-12T17:42:20Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think and learn like humans. These systems can perform tasks that typically require human intelligence, such as understanding language, recognizing patterns, solving problems, and making decisions. AI powers a wide range of technologies, from voice assistants and recommendation engines to self-driving cars and advanced robotics.\",\n    \"context_used\": \"none\",\n    \"conversation_id\": \"mem_cm4h4g7a90ree0srac5swg6sx_1\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Chat Agent\",\n    \"timestamp\": \"2024-06-12T17:42:20Z\"\n  }\n}"
+}
