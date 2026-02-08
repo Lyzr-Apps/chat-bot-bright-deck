@@ -71,21 +71,28 @@ export async function callAIAgent(
   options?: { user_id?: string; session_id?: string; assets?: string[] }
 ): Promise<AIAgentResponse> {
   try {
+    const payload = {
+      message,
+      agent_id,
+      user_id: options?.user_id,
+      session_id: options?.session_id,
+      assets: options?.assets,
+    }
+
+    console.log('[AI Agent] Making POST request to /api/agent with:', payload)
+
     const response = await fetch('/api/agent', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({
-        message,
-        agent_id,
-        user_id: options?.user_id,
-        session_id: options?.session_id,
-        assets: options?.assets,
-      }),
+      body: JSON.stringify(payload),
     })
 
+    console.log('[AI Agent] Response status:', response.status, response.statusText)
+
     const data = await response.json()
+    console.log('[AI Agent] Response data:', data)
     return data
   } catch (error) {
     return {
